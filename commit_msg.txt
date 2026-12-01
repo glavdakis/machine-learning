@@ -1,9 +1,0 @@
-Add reproducible environment setup and update dependencies
-
-- Add requirements.txt pinning numpy, pandas, scikit-learn, scipy and matplotlib
-- Add .gitignore for the local .venv
-- Replace README installation steps with virtual environment setup
-- Upgrade scikit-learn to 1.9.1: 1.7.x fetches OpenML data from
-  api.openml.org, which no longer serves the API, breaking assignment 3
-- Pin scipy 1.18.1 to match scikit-learn 1.9.1
-- Re-run all notebooks with the new environment
