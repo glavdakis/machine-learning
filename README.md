@@ -21,18 +21,10 @@ This repository contains the assignments for the **Machine Learning** course at 
 - Ensemble learning and performance comparison
 - **Dataset:** Pima Indians Diabetes (OpenML)
 
-## Dependencies
-
-The notebooks require the following Python libraries:
-
-- `numpy` — numerical computations and array operations  
-- `pandas` — data manipulation and analysis  
-- `scikit-learn` — ML algorithms, datasets, model selection, preprocessing, and evaluation  
-- `matplotlib` — plotting and data visualization  
-
-## Installation
-
-Install all required dependencies using **pip**:
+## Setup
 
 ```bash
-pip install numpy pandas scikit-learn matplotlib
+python -m venv .venv
+source .venv/Scripts/activate   # Windows PowerShell: .venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+```
